@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; connect-src https:; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex">
+  <title>Word by Word: delete your account</title>
+  <style>
+    body { font-family: Georgia, serif; max-width: 34rem; margin: 2rem auto; padding: 0 1rem; color: #2b2620; background: #f7f2e8; line-height: 1.5; }
+    h1 { font-size: 1.5rem; }
+    label { display: block; margin-top: .75rem; }
+    input { width: 100%; padding: .5rem; font-size: 1rem; box-sizing: border-box; }
+    button { margin-top: 1rem; padding: .6rem 1rem; font-size: 1rem; cursor: pointer; }
+    .danger { background: #9b2c2c; color: #fff; border: 0; }
+    .error { color: #9b2c2c; }
+    .strong { font-weight: 600; }
+    [hidden] { display: none; }
+  </style>
+  <script src="config.js"></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <h1 data-t="title"></h1>
+  <p data-t="intro"></p>
+  <ul>
+    <li data-t="deleted"></li>
+    <li data-t="kept"></li>
+    <li data-t="devices"></li>
+  </ul>
+  <p class="strong" data-t="subscription"></p>
+  <p><a href="https://play.google.com/store/account/subscriptions" rel="noopener" data-t="openPlay"></a></p>
+
+  <section id="signin" hidden>
+    <h2 data-t="signInTitle"></h2>
+    <form id="email-form">
+      <label><span data-t="email"></span>
+        <input id="email" type="email" autocomplete="email" required></label>
+      <label><span data-t="password"></span>
+        <input id="password" type="password" autocomplete="current-password" required></label>
+      <button type="submit" data-t="signIn"></button>
+    </form>
+    <button id="google" type="button" data-t="google"></button>
+  </section>
+
+  <section id="confirm" hidden>
+    <h2 data-t="confirmTitle"></h2>
+    <p data-t="confirmBody"></p>
+    <button id="delete" class="danger" type="button" data-t="confirm"></button>
+  </section>
+
+  <p id="done" hidden data-t="done"></p>
+  <p id="status" class="error" role="alert"></p>
+</body>
+</html>
