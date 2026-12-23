@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta http-equiv="Content-Security-Policy"
-        content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; connect-src https:; base-uri 'none'; form-action 'none'">
+        content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; connect-src https://fxqmgugjpgtwmwngtsxk.supabase.co; base-uri 'none'; form-action 'none'">
   <meta name="referrer" content="no-referrer">
   <meta name="robots" content="noindex">
   <title>Word by Word: delete your account</title>
@@ -48,7 +48,9 @@
   <section id="confirm" hidden>
     <h2 data-t="confirmTitle"></h2>
     <p data-t="confirmBody"></p>
+    <p><strong id="who"></strong></p>
     <button id="delete" class="danger" type="button" data-t="confirm"></button>
+    <button id="other" type="button" data-t="other"></button>
   </section>
 
   <p id="done" hidden data-t="done"></p>

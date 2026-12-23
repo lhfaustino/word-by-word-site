@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; connect-src https://fxqmgugjpgtwmwngtsxk.supabase.co; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex">
+  <title>Word by Word</title>
+  <style>
+    body { font-family: Georgia, serif; max-width: 34rem; margin: 2rem auto; padding: 0 1rem; color: #2b2620; background: #f7f2e8; line-height: 1.5; }
+    h1 { font-size: 1.5rem; }
+    label { display: block; margin-top: .75rem; }
+    input { width: 100%; padding: .5rem; font-size: 1rem; box-sizing: border-box; }
+    button { margin-top: 1rem; padding: .6rem 1rem; font-size: 1rem; cursor: pointer; }
+    .error { color: #9b2c2c; }
+    [hidden] { display: none; }
+  </style>
+  <script src="config.js"></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <h1 id="title"></h1>
+  <p id="message"></p>
+
+  <form id="reset" hidden>
+    <label><span data-t="newPassword"></span>
+      <input id="password" type="password" autocomplete="new-password" minlength="8" required></label>
+    <label><span data-t="repeatPassword"></span>
+      <input id="repeat" type="password" autocomplete="new-password" minlength="8" required></label>
+    <button type="submit" data-t="save"></button>
+  </form>
+
+  <p id="status" class="error" role="alert"></p>
+</body>
+</html>
